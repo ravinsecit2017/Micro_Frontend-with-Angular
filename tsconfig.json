@@ -21,5 +21,43 @@
     "strictInputAccessModifiers": true,
     "strictTemplates": true
   },
-  "files": []
+  "files": [],
+  "references": [
+    {
+      "path": "./projects/host/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/host/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/remote/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/remote/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/product/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/product/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/about/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/about/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/contact/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/contact/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/cart/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/cart/tsconfig.spec.json"
+    }
+  ]
 }
